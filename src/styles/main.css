@@ -455,8 +455,8 @@ html[data-theme=dark] .physical-bay .door-info .door-info-subtitle{color:#ddbe98
   position:absolute;
   inset:0;
   background:linear-gradient(to bottom,transparent 47%,#811c2e 68%,#942d35 100%);
-  -webkit-mask-image:url('/images/profile-cutout.webp');
-  mask-image:url('/images/profile-cutout.webp');
+  -webkit-mask-image:url('/images/profile-cutout.png');
+  mask-image:url('/images/profile-cutout.png');
   -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
   -webkit-mask-size:contain;mask-size:contain;
   -webkit-mask-position:bottom center;mask-position:bottom center;
@@ -552,8 +552,8 @@ html[data-theme=dark] .physical-bay .door-info .door-info-subtitle{color:#ddbe98
 .hero .portrait-frame::after{
  opacity:.72!important;
  background:linear-gradient(to bottom,transparent 45%,#ab2730 70%,#b42e37 100%)!important;
- -webkit-mask-image:radial-gradient(circle 95px at var(--px,-400px) var(--py,-400px),black 0 49%,rgba(0,0,0,.78) 72%,transparent 100%),url('/images/profile-cutout.webp')!important;
- mask-image:radial-gradient(circle 95px at var(--px,-400px) var(--py,-400px),black 0 49%,rgba(0,0,0,.78) 72%,transparent 100%),url('/images/profile-cutout.webp')!important;
+ -webkit-mask-image:radial-gradient(circle 95px at var(--px,-400px) var(--py,-400px),black 0 49%,rgba(0,0,0,.78) 72%,transparent 100%),url('/images/profile-cutout.png')!important;
+ mask-image:radial-gradient(circle 95px at var(--px,-400px) var(--py,-400px),black 0 49%,rgba(0,0,0,.78) 72%,transparent 100%),url('/images/profile-cutout.png')!important;
  -webkit-mask-composite:source-in!important;mask-composite:intersect!important;
 }
 .hero .portrait-frame:hover::after{opacity:.72!important;}
